@@ -90,29 +90,41 @@ commonLabels:
 namespace: spinnaker
 images:
 - name: us-docker.pkg.dev/spinnaker-community/docker/clouddriver
-  newTag: spinnaker-master-latest-validated
+  newName: osoriano/clouddriver
+  newTag: osoriano-release-1.28.x
 - name: us-docker.pkg.dev/spinnaker-community/docker/deck
-  newTag: spinnaker-master-latest-validated
+  newName: osoriano/deck
+  newTag: osoriano-release-1.28.x
 - name: us-docker.pkg.dev/spinnaker-community/docker/echo
-  newTag: spinnaker-master-latest-validated
+  newName: osoriano/echo
+  newTag: osoriano-release-1.28.x
 - name: us-docker.pkg.dev/spinnaker-community/docker/fiat
-  newTag: spinnaker-master-latest-validated
+  newName: osoriano/fiat
+  newTag: osoriano-release-1.28.x
 - name: us-docker.pkg.dev/spinnaker-community/docker/front50
-  newTag: spinnaker-master-latest-validated
+  newName: osoriano/front50
+  newTag: osoriano-release-1.28.x
 - name: us-docker.pkg.dev/spinnaker-community/docker/gate
-  newTag: spinnaker-master-latest-validated
+  newName: osoriano/gate
+  newTag: osoriano-release-1.28.x
 - name: us-docker.pkg.dev/spinnaker-community/docker/igor
-  newTag: spinnaker-master-latest-validated
+  newName: osoriano/igor
+  newTag: osoriano-release-1.28.x
 - name: us-docker.pkg.dev/spinnaker-community/docker/kayenta
-  newTag: spinnaker-master-latest-validated
+  newName: osoriano/kayenta
+  newTag: osoriano-release-1.28.x
 - name: us-docker.pkg.dev/spinnaker-community/docker/monitoring-daemon
-  newTag: spinnaker-master-latest-validated
+  newName: osoriano/monitoring-daemon
+  newTag: osoriano-release-1.28.x
 - name: us-docker.pkg.dev/spinnaker-community/docker/orca
-  newTag: spinnaker-master-latest-validated
+  newName: osoriano/orca
+  newTag: osoriano-release-1.28.x
 - name: us-docker.pkg.dev/spinnaker-community/docker/rosco
-  newTag: spinnaker-master-latest-validated
+  newName: osoriano/rosco
+  newTag: osoriano-release-1.28.x
 - name: us-docker.pkg.dev/spinnaker-community/docker/keel
-  newTag: spinnaker-master-latest-validated
+  newName: osoriano/keel
+  newTag: osoriano-release-1.28.x
 patches:
 - path: patches/front50.yaml
   target:
