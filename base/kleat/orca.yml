@@ -1,6 +1,6 @@
 services:
   keel:
-    enabled: true
+    enabled: false
 tasks:
   executionWindow:
     timezone: America/Los_Angeles

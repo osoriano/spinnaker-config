@@ -81,7 +81,7 @@ resources:
 - github.com/spinnaker/kustomization-base/core?ref=master
 # - github.com/spinnaker/kustomization-base/kayenta?ref=master
 # - github.com/spinnaker/kustomization-base/fiat?ref=master
-- github.com/spinnaker/kustomization-base/keel?ref=master
+# - github.com/spinnaker/kustomization-base/keel?ref=master
 commonLabels:
   app.kubernetes.io/component: server
   app.kubernetes.io/managed-by: kleat

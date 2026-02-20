@@ -28,7 +28,7 @@ scheduler:
     timezone: America/Los_Angeles
 services:
   keel:
-    enabled: true
+    enabled: false
 slack:
   enabled: false
 stats:

@@ -11,3 +11,8 @@ server:
     enabled: false
 x509:
   enabled: false
+cors:
+  allow-mode: list
+  allowed-origins:
+  - "http://osoriano.com:9000"
+

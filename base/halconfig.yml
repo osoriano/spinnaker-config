@@ -193,7 +193,7 @@ stats:
   connectionTimeoutMillis: 3000
   readTimeoutMillis: 5000
 managedDelivery:
-  enabled: true
+  enabled: false
   keel:
     plugins:
       ec2:
